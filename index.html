@@ -1,172 +1,340 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
 
-  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="index.css">
-  <title>Frontend Mentor | Single-page developer portfolio</title>
-</head>
-<body>
-
-  <header class="site-header">
-    <a href="#intro">adamkeyes</a>
-  </header>
-
-  <main>
-    <section id="intro" aria-labelledby="intro-title">
-      <h1 id="intro-title">Nice to meet you! I'm Adam Keyes.</h1>
-
-      <p>Based in the UK, I'm a front-end developer passionate about
-        building accessible web apps that users love.</p>
-
-      <a href="#contact">Contact me</a>
-    </section>
-
-    <section aria-labelledby="skills-title">
-      <h2 id="skills-title">Skills</h2>
-
-      <dl>
-        <div>
-          <dt>HTML</dt>
-          <dd>4 Years Experience</dd>
-        </div>
-        <div>
-          <dt>CSS</dt>
-          <dd>4 Years Experience</dd>
-        </div>
-        <div>
-          <dt>JavaScript</dt>
-          <dd>4 Years Experience</dd>
-        </div>
-        <div>
-          <dt>Accessibility</dt>
-          <dd>4 Years Experience</dd>
-        </div>
-        <div>
-          <dt>React</dt>
-          <dd>3 Years Experience</dd>
-        </div>
-        <div>
-          <dt>Sass</dt>
-          <dd>3 Years Experience</dd>
-        </div>
-      </dl>
-
-    </section>
-
-    <section aria-labelledby="projects-title">
-      <h2 id="projects-title">Projects</h2>
-
-      <a href="#contact">Contact me</a>
-
-      <ul aria-labelledby="projects-title">
-        <li>
-          <article aria-labelledby="design-portfolio-title">
-            <h3 id="design-portfolio-title">Design portfolio</h3>
-            <ul aria-label="Technologies">
-              <li>HTML</li>
-              <li>CSS</li>
-            </ul>
-            <a>View project</a>
-            <a>View code</a>
-          </article>
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+    <link
+      rel="preconnect"
+      href="https://fonts.googleapis.com"
+    />
+    <link
+      rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="index.css"
+    />
+    <title>Frontend Mentor | Single-page developer portfolio</title>
+  </head>
+  <body>
+    <header class="c-site-header">
+      <a class="c-site-brand" href="#intro">adamkeyes</a>
+      <ul class="c-social-links">
+        <li class="c-social-links__item">
+          <a class="c-social-links__link" href="#"
+            ><img
+              width="25"
+              height="24"
+              src="./assets/images/icon-github.svg"
+              alt="GitHub"
+          /></a>
         </li>
-        <li>
-          <article aria-labelledby="e-learning-landing-page-title">
-            <h3 id="e-learning-landing-page-title">E-learning landing page</h3>
-            <ul aria-label="Technologies">
-              <li>HTML</li>
-              <li>CSS</li>
-            </ul>
-            <a>View project</a>
-            <a>View code</a>
-          </article>
+        <li class="c-social-links__item">
+          <a class="c-social-links__link" href="#"
+            ><img
+              width="26"
+              height="23"
+              src="./assets/images/icon-frontend-mentor.svg"
+              alt="Frontend Mentor"
+          /></a>
         </li>
-        <li>
-          <article aria-labelledby="todo-web-app-title">
-            <h3 id="todo-web-app-title">Todo web app</h3>
-            <ul aria-label="Technologies">
-              <li>HTML</li>
-              <li>CSS</li>
-              <li>JavaScript</li>
-            </ul>
-            <a>View project</a>
-            <a>View code</a>
-          </article>
+        <li class="c-social-links__item">
+          <a class="c-social-links__link" href="#"
+            ><img
+              width="25"
+              height="24"
+              src="./assets/images/icon-linkedin.svg"
+              alt="LinkedIn"
+          /></a>
         </li>
-        <li>
-          <article aria-labelledby="entertainment-web-app-title">
-            <h3 id="entertainment-web-app-title">Entertainment web app</h3>
-            <ul aria-label="Technologies">
-              <li>HTML</li>
-              <li>CSS</li>
-              <li>JavaScript</li>
-            </ul>
-            <a>View project</a>
-            <a>View code</a>
-          </article>
-        </li>
-        <li>
-          <article aria-labelledby="memory-game-title">
-            <h3 id="memory-game-title">Memory Game</h3>
-            <ul aria-label="Technologies">
-              <li>HTML</li>
-              <li>CSS</li>
-              <li>JavaScript</li>
-            </ul>
-            <a>View project</a>
-            <a>View code</a>
-          </article>
-        </li>
-        <li>
-          <article aria-labelledby="art-gallery-showcase-title">
-            <h3 id="art-gallery-showcase-title">Art gallery showcase</h3>
-            <ul aria-label="Technologies">
-              <li>HTML</li>
-              <li>CSS</li>
-              <li>JavaScript</li>
-            </ul>
-            <a>View project</a>
-            <a>View code</a>
-          </article>
+        <li class="c-social-links__item">
+          <a class="c-social-links__link" href="#"
+            ><img
+              width="24"
+              height="20"
+              src="./assets/images/icon-twitter.svg"
+              alt="Twitter"
+          /></a>
         </li>
       </ul>
+      <picture class="c-site-header__portrait">
+        <source
+          srcset="./assets/images/image-profile-desktop.webp"
+          type="image/webp"
+          media="(min-width: 64em)"
+        />
+        <source
+          srcset="./assets/images/image-profile-tablet.webp"
+          type="image/webp"
+          media="(min-width: 48em)"
+        />
+        <img
+          src="./assets/images/image-profile-mobile.webp"
+          alt=""
+        />
+      </picture>
+    </header>
 
-    </section>
+    <main>
+      <section class="c-intro"
+        id="intro"
+        aria-labelledby="intro-title"
+      >
+        <h1 class="c-intro__title" id="intro-title">Nice to meet you! I'm Adam Keyes.</h1>
 
-    <section id="contact" aria-labelledby="contact-title">
-      <h2 id="contact-title">Contact</h2>
+        <p class="c-intro__description">
+          Based in the UK, I'm a front-end developer passionate about building
+          accessible web apps that users love.
+        </p>
 
-      <p>I would love to hear about your project and how I could help. Please
-        fill in the form, and I’ll get back to you as soon as possible.</p>
+        <a class="c-contact-link" href="#contact">Contact me</a>
+      </section>
 
-      <form method="post" aria-labelledby="contact-title">
-        <div>
-          <label for="contact-name">Name</label>
-          <input id="contact-name" name="name" type="text" autocomplete="name" required>
-        </div>
-        <div>
-          <label for="contact-email">Email</label>
-          <input id="contact-email" name="email" type="email" autocomplete="email" required>
-        </div>
-        <div>
-          <label for="contact-message">Message</label>
-          <textarea id="contact-message" name="message" rows="4" required></textarea>
-        </div>
-        <button type="submit">Send message</button>
-      </form>
+      <section class="c-skills" aria-labelledby="skills-title">
+        <h2 class="c-skills__title" id="skills-title">Skills</h2>
 
-    </section>
-  </main>
+        <dl class="c-skills__list">
+          <div class="c-skills__item">
+            <dt class="c-skills__name">HTML</dt>
+            <dd class="c-skills__experience">4 Years Experience</dd>
+          </div>
+          <div class="c-skills__item">
+            <dt class="c-skills__name">CSS</dt>
+            <dd class="c-skills__experience">4 Years Experience</dd>
+          </div>
+          <div class="c-skills__item">
+            <dt class="c-skills__name">JavaScript</dt>
+            <dd class="c-skills__experience">4 Years Experience</dd>
+          </div>
+          <div class="c-skills__item">
+            <dt class="c-skills__name">Accessibility</dt>
+            <dd class="c-skills__experience">4 Years Experience</dd>
+          </div>
+          <div class="c-skills__item">
+            <dt class="c-skills__name">React</dt>
+            <dd class="c-skills__experience">3 Years Experience</dd>
+          </div>
+          <div class="c-skills__item">
+            <dt class="c-skills__name">Sass</dt>
+            <dd class="c-skills__experience">3 Years Experience</dd>
+          </div>
+        </dl>
+      </section>
 
-  <footer class="site-footer">
-    <a href="#intro">adamkeyes</a>
-  </footer>
+      <section class="c-projects" aria-labelledby="projects-title">
+        <h2 class="c-projects__title" id="projects-title">Projects</h2>
 
-</body>
+        <a class="c-contact-link" href="#contact">Contact me</a>
+
+        <ul class="c-projects__list" aria-labelledby="projects-title">
+          <li class="c-projects__item">
+            <article class="c-project-card" aria-labelledby="design-portfolio-title">
+              <picture class="c-project-card__preview">
+                <source
+                  srcset="./assets/images/thumbnail-project-1-large.webp"
+                  type="image/webp"
+                  media="(min-width: 48em)"
+                />
+                <img
+                  src="./assets/images/thumbnail-project-1-small.webp"
+                  alt=""
+                />
+              </picture>
+              <h3 class="c-project-card__title" id="design-portfolio-title">Design portfolio</h3>
+              <ul class="c-project-card__technologies" aria-label="Technologies">
+                <li class="c-project-card__technology">HTML</li>
+                <li class="c-project-card__technology">CSS</li>
+              </ul>
+              <a class="c-project-card__link" href="#" aria-label="View project for Design portfolio">View project</a>
+              <a class="c-project-card__link" href="#" aria-label="View code for Design portfolio">View code</a>
+            </article>
+          </li>
+          <li class="c-projects__item">
+            <article class="c-project-card" aria-labelledby="e-learning-landing-page-title">
+              <picture class="c-project-card__preview">
+                <source
+                  srcset="./assets/images/thumbnail-project-2-large.webp"
+                  type="image/webp"
+                  media="(min-width: 48em)"
+                />
+                <img
+                  src="./assets/images/thumbnail-project-2-small.webp"
+                  alt=""
+                />
+              </picture>
+              <h3 class="c-project-card__title" id="e-learning-landing-page-title">
+                E-learning landing page
+              </h3>
+              <ul class="c-project-card__technologies" aria-label="Technologies">
+                <li class="c-project-card__technology">HTML</li>
+                <li class="c-project-card__technology">CSS</li>
+              </ul>
+              <a class="c-project-card__link" href="#" aria-label="View project for E-learning landing page">View project</a>
+              <a class="c-project-card__link" href="#" aria-label="View code for E-learning landing page">View code</a>
+            </article>
+          </li>
+          <li class="c-projects__item">
+            <article class="c-project-card" aria-labelledby="todo-web-app-title">
+              <picture class="c-project-card__preview">
+                <source
+                  srcset="./assets/images/thumbnail-project-3-large.webp"
+                  type="image/webp"
+                  media="(min-width: 48em)"
+                />
+                <img
+                  src="./assets/images/thumbnail-project-3-small.webp"
+                  alt=""
+                />
+              </picture>
+              <h3 class="c-project-card__title" id="todo-web-app-title">Todo web app</h3>
+              <ul class="c-project-card__technologies" aria-label="Technologies">
+                <li class="c-project-card__technology">HTML</li>
+                <li class="c-project-card__technology">CSS</li>
+                <li class="c-project-card__technology">JavaScript</li>
+              </ul>
+              <a class="c-project-card__link" href="#" aria-label="View project for Todo web app">View project</a>
+              <a class="c-project-card__link" href="#" aria-label="View code for Todo web app">View code</a>
+            </article>
+          </li>
+          <li class="c-projects__item">
+            <article class="c-project-card" aria-labelledby="entertainment-web-app-title">
+              <picture class="c-project-card__preview">
+                <source
+                  srcset="./assets/images/thumbnail-project-4-large.webp"
+                  type="image/webp"
+                  media="(min-width: 48em)"
+                />
+                <img
+                  src="./assets/images/thumbnail-project-4-small.webp"
+                  alt=""
+                />
+              </picture>
+              <h3 class="c-project-card__title" id="entertainment-web-app-title">Entertainment web app</h3>
+              <ul class="c-project-card__technologies" aria-label="Technologies">
+                <li class="c-project-card__technology">HTML</li>
+                <li class="c-project-card__technology">CSS</li>
+                <li class="c-project-card__technology">JavaScript</li>
+              </ul>
+              <a class="c-project-card__link" href="#" aria-label="View project for Entertainment web app">View project</a>
+              <a class="c-project-card__link" href="#" aria-label="View code for Entertainment web app">View code</a>
+            </article>
+          </li>
+          <li class="c-projects__item">
+            <article class="c-project-card" aria-labelledby="memory-game-title">
+              <picture class="c-project-card__preview">
+                <source
+                  srcset="./assets/images/thumbnail-project-5-large.webp"
+                  type="image/webp"
+                  media="(min-width: 48em)"
+                />
+                <img
+                  src="./assets/images/thumbnail-project-5-small.webp"
+                  alt=""
+                />
+              </picture>
+              <h3 class="c-project-card__title" id="memory-game-title">Memory Game</h3>
+              <ul class="c-project-card__technologies" aria-label="Technologies">
+                <li class="c-project-card__technology">HTML</li>
+                <li class="c-project-card__technology">CSS</li>
+                <li class="c-project-card__technology">JavaScript</li>
+              </ul>
+              <a class="c-project-card__link" href="#" aria-label="View project for Memory Game">View project</a>
+              <a class="c-project-card__link" href="#" aria-label="View code for Memory Game">View code</a>
+            </article>
+          </li>
+          <li class="c-projects__item">
+            <article class="c-project-card" aria-labelledby="art-gallery-showcase-title">
+              <picture class="c-project-card__preview">
+                <source
+                  srcset="./assets/images/thumbnail-project-6-large.webp"
+                  type="image/webp"
+                  media="(min-width: 48em)"
+                />
+                <img
+                  src="./assets/images/thumbnail-project-6-small.webp"
+                  alt=""
+                />
+              </picture>
+              <h3 class="c-project-card__title" id="art-gallery-showcase-title">Art gallery showcase</h3>
+              <ul class="c-project-card__technologies" aria-label="Technologies">
+                <li class="c-project-card__technology">HTML</li>
+                <li class="c-project-card__technology">CSS</li>
+                <li class="c-project-card__technology">JavaScript</li>
+              </ul>
+              <a class="c-project-card__link" href="#" aria-label="View project for Art gallery showcase">View project</a>
+              <a class="c-project-card__link" href="#" aria-label="View code for Art gallery showcase">View code</a>
+            </article>
+          </li>
+        </ul>
+      </section>
+
+      <section class="c-contact"
+        id="contact"
+        aria-labelledby="contact-title"
+      >
+        <h2 class="c-contact__title" id="contact-title">Contact</h2>
+
+        <p class="c-contact__description">
+          I would love to hear about your project and how I could help. Please
+          fill in the form, and I’ll get back to you as soon as possible.
+        </p>
+
+        <form class="c-contact-form"
+          method="post"
+          aria-labelledby="contact-title"
+        >
+          <div class="c-contact-form__field">
+            <label class="c-contact-form__label" for="contact-name">Name</label>
+            <input class="c-contact-form__input"
+              id="contact-name"
+              name="name"
+              type="text"
+              autocomplete="name"
+              required
+            />
+          </div>
+          <div class="c-contact-form__field">
+            <label class="c-contact-form__label" for="contact-email">Email</label>
+            <input class="c-contact-form__input"
+              id="contact-email"
+              name="email"
+              type="email"
+              autocomplete="email"
+              required
+            />
+          </div>
+          <div class="c-contact-form__field">
+            <label class="c-contact-form__label" for="contact-message">Message</label>
+            <textarea class="c-contact-form__input"
+              id="contact-message"
+              name="message"
+              rows="4"
+              required
+            ></textarea>
+          </div>
+          <button class="c-contact-form__submit" type="submit">Send message</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="c-site-footer">
+      <a class="c-site-brand" href="#intro">adamkeyes</a>
+    </footer>
+  </body>
 </html>
