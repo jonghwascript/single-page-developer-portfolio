@@ -33,3 +33,383 @@
   --input-error-underline: 1px solid var(--color-error);
   --placeholder-opacity: 0.5;
 }
+
+/* ===== 리셋 ===== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body,
+h1,
+h2,
+h3,
+figure,
+p,
+ul,
+dl,
+dd {
+  margin: 0;
+}
+
+ul {
+  padding: 0;
+  list-style: none;
+}
+
+img,
+picture,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+  border: 0;
+}
+
+.u-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+
+body {
+  font-family: var(--font-family);
+  height: 100vh;
+  background-color: var(--color-background);
+  background-image:
+    url("./assets/images/pattern-rings.svg"),
+    url("./assets/images/pattern-circle.svg");
+  background-repeat: no-repeat, no-repeat;
+  background-position:
+    top 124px right 49vw,
+    top 254px left 82.93vw;
+}
+
+.c-site-header {
+  width: min(100%, 174px);
+  margin-inline: auto;
+  padding-block-start: 20px;
+  position: relative;
+}
+
+.c-site__wrapper {
+  margin-inline: auto;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.c-site-brand {
+  font: var(--font-heading-m);
+  color: var(--color-text-primary);
+}
+
+.c-social-links {
+  display: flex;
+  gap: 25px;
+  justify-content: space-between;
+}
+
+.c-social-links__link {
+  width: 19px;
+  height: auto;
+}
+
+.c-site-header__portrait {
+  position: absolute;
+  width: 174px;
+  height: 386px;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.c-site__image-profile {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.c-main {
+  margin-block-start: 331px;
+  padding-inline: 16px;
+}
+
+.c-intro {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.c-intro__title {
+  font-size: 40px;
+  font-family: var(--font-weight-bold);
+  color: var(--color-text-primary);
+  letter-spacing: -1.14px;
+  line-height: 40px;
+  text-align: center;
+}
+
+.c-intro__accent {
+  position: relative;
+}
+
+.c-intro__accent::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 3px;
+  width: 100%;
+  height: 4px;
+  background-color: var(--color-accent);
+}
+
+.c-intro__description {
+  font: var(--font-input);
+  color: var(--color-text-secondary);
+  text-align: center;
+}
+
+.c-contact-link {
+  font: var(--font-button);
+  color: var(--color-text-primary);
+  text-align: center;
+  position: relative;
+  text-decoration: underline;
+  text-underline-offset: 10px;
+  text-decoration-color: var(--color-accent);
+}
+
+.c-skills {
+  margin-block-start: 80px;
+  padding-block: 40px;
+  border-top: 1px solid #fff;
+  border-bottom: 1px solid #fff;
+  position: relative;
+}
+
+.c-skills::after {
+  content: "";
+  position: absolute;
+  top: 67%;
+  left: 46.13vw;
+  width: 539px;
+  height: 129px;
+  background-image: url("./assets/images/pattern-rings.svg");
+  background-repeat: no-repeat;
+}
+
+.c-skills__list {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.c-skills__item {
+  text-align: center;
+}
+
+.c-skills__name {
+  color: var(--color-text-primary);
+  font-size: 32px;
+  font-weight: var(--font-weight-bold);
+  letter-spacing: -1px;
+  line-height: 40px;
+}
+
+.c-skills__experience {
+  color: var(--color-text-secondary);
+  font-size: 16px;
+  line-height: 26px;
+  font-weight: var(--font-weight-medium);
+}
+
+.c-projects {
+  margin-block-start: 79px;
+}
+
+.c-projects__text {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.c-projects__title {
+  font-size: 40px;
+  font-weight: var(--font-weight-bold);
+  line-height: 40px;
+  color: var(--color-text-primary);
+}
+
+.c-projects__list {
+  margin-block-start: 40px;
+}
+
+.c-projects__item {
+  margin-block-start: 40px;
+}
+
+.c-project-card {
+}
+
+.c-project-card__preview img {
+  width: 343px;
+  height: auto;
+  object-fit: cover;
+}
+
+.c-project-card__title {
+  margin-block-start: 20px;
+  font: var(--font-heading-m);
+  color: var(--color-text-primary);
+}
+
+.c-project-card__technologies {
+  margin-block-start: 7px;
+  margin-block-end: 20px;
+  display: flex;
+  gap: 18px;
+}
+
+.c-project-card__technology {
+  font: var(--font-body);
+  color: var(--color-text-secondary);
+}
+
+.c-project-card__link {
+  font: var(--font-input);
+  color: var(--color-text-primary);
+  letter-spacing: var(--tracking-button);
+  text-transform: uppercase;
+  text-decoration: underline;
+  text-underline-offset: 10px;
+  text-decoration-color: var(--color-accent);
+}
+
+.c-project-card__link + .c-project-card__link {
+  margin-inline-start: 30px;
+}
+
+.c-contact {
+  margin-block-start: 80px;
+  background-color: var(--color-surface);
+  margin-inline: -16px;
+  padding-top: 60px;
+  padding-inline: 16px;
+  position: relative;
+}
+
+.c-contact::after {
+  content: "";
+  position: absolute;
+  top: 89.3%;
+  right: 49vw;
+  width: 539px;
+  height: 129px;
+  background-image: url("./assets/images/pattern-rings.svg");
+  background-repeat: no-repeat;
+}
+
+.c-contact__title {
+  font-size: 40px;
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text-primary);
+  line-height: 40px;
+  letter-spacing: -1.14px;
+  text-align: center;
+}
+
+.c-contact__description {
+  margin-block-start: 20px;
+  font-size: 16px;
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text-secondary);
+  line-height: 26px;
+  text-align: center;
+}
+
+.c-contact-form {
+  margin-block-start: 50px;
+  display: flow-root;
+  padding-bottom: 87px;
+  border-bottom: 1px solid var(--color-text-primary);
+}
+
+.c-contact-form__field + .c-contact-form__field {
+  margin-block-start: 32px;
+}
+
+.c-contact-form__input {
+  width: 100%;
+  height: 43px;
+  background-color: var(--color-surface);
+  border: 0;
+  padding-inline-start: 24px;
+  border-bottom: 1px solid var(--color-text-primary);
+}
+
+.c-contact-form__textarea {
+  width: 100%;
+  height: 107px;
+  background-color: var(--color-surface);
+  border: 0;
+  padding-inline-start: 24px;
+  border-bottom: 1px solid var(--color-text-primary);
+}
+
+.c-contact-form__input::placeholder,
+.c-contact-form__textarea::placeholder {
+  font: var(--font-input);
+  color: var(--color-text-secondary);
+}
+
+.c-contact-form__submit {
+  margin-block-start: 32px;
+  text-transform: uppercase;
+  font: var(--font-button);
+  letter-spacing: 2.29px;
+  background-color: transparent;
+  color: var(--color-text-primary);
+  text-decoration: underline;
+  text-underline-offset: 10px;
+  text-decoration-color: var(--color-accent);
+  float: right;
+}
+
+.c-site-footer {
+  padding-block-start: 39px;
+  padding-block-end: 60px;
+  background-color: var(--color-surface);
+  margin-inline: -16px;
+  text-align: center;
+}
+
+.c-social-links {
+  margin-block-start: 20px;
+  max-width: 154px;
+  margin-inline: auto;
+  display: flex;
+  gap: 25px;
+}
+
+.c-social-links__link img {
+  width: 19px;
+  height: 19px;
+}
