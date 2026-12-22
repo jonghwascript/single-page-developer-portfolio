@@ -30,15 +30,16 @@
       rel="stylesheet"
       href="index.css"
     />
-    <title>Frontend Mentor | Single-page developer portfolio</title>
+    <title>jason | Front-end developer portfolio</title>
   </head>
   <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
     <header class="c-site-header">
       <div class="c-site__wrapper">
         <a
           class="c-site-brand"
           href="#intro"
-          >adamkeyes</a
+          >jason</a
         >
         <ul class="c-social-links">
           <li class="c-social-links__item">
@@ -92,27 +93,17 @@
         </ul>
       </div>
       <picture class="c-site-header__portrait">
-        <source
-          srcset="./assets/images/image-profile-desktop.webp"
-          type="image/webp"
-          media="(min-width: 64em)"
-        />
-        <source
-          srcset="./assets/images/image-profile-tablet.webp"
-          type="image/webp"
-          media="(min-width: 48em)"
-        />
         <img
-          width="348"
-          height="766"
+          width="1254"
+          height="1254"
           class="c-site__image-profile"
-          src="./assets/images/image-profile-mobile.webp"
+          src="./assets/images/profile-grayscale.png"
           alt=""
         />
       </picture>
     </header>
 
-    <main class="c-main">
+    <main class="c-main" id="main-content" tabindex="-1">
       <section
         class="c-intro"
         id="intro"
@@ -123,7 +114,7 @@
           id="intro-title"
         >
           Nice to <span class="c-intro__line">meet you! I'm</span>
-          <span class="c-intro__accent">Adam Keyes</span>.
+          <span class="c-intro__accent">jason</span>.
         </h1>
 
         <p class="c-intro__description">
@@ -133,7 +124,7 @@
 
         <a
           class="c-contact-link"
-          href="#contact"
+          href="#contact-form"
           >Contact me</a
         >
       </section>
@@ -191,7 +182,7 @@
 
           <a
             class="c-contact-link"
-            href="#contact"
+            href="#contact-form"
             >Contact me</a
           >
         </div>
@@ -202,42 +193,43 @@
           <li class="c-projects__item">
             <article
               class="c-project-card"
-              aria-labelledby="design-portfolio-title"
+              aria-labelledby="galleria-slideshow-site-title"
             >
               <picture class="c-project-card__preview">
                 <source
-                  srcset="./assets/images/thumbnail-project-1-large.webp"
-                  type="image/webp"
+                  srcset="./assets/images/galleria-slideshow-site-large.jpg"
+                  type="image/jpeg"
                   media="(min-width: 48em)"
                 />
                 <img
-                  src="./assets/images/thumbnail-project-1-small.webp"
+                  src="./assets/images/galleria-slideshow-site-small.jpg"
                   alt=""
                 />
               </picture>
               <h3
                 class="c-project-card__title"
-                id="design-portfolio-title"
+                id="galleria-slideshow-site-title"
               >
-                Design portfolio
+                Galleria slideshow
               </h3>
               <ul
                 class="c-project-card__technologies"
                 aria-label="Technologies"
               >
                 <li class="c-project-card__technology">HTML</li>
-                <li class="c-project-card__technology">CSS</li>
+                <li class="c-project-card__technology">SCSS</li>
+                <li class="c-project-card__technology">JavaScript</li>
               </ul>
               <a
                 class="c-project-card__link"
-                href="#"
-                aria-label="View project for Design portfolio"
+                href="https://jonghwascript.github.io/galleria-slideshow-site/index.html"
+                aria-label="View project for Galleria slideshow"
                 >View project</a
               >
               <a
                 class="c-project-card__link"
-                href="#"
-                aria-label="View code for Design portfolio"
+                href="https://github.com/jonghwascript/galleria-slideshow-site"
+                aria-label="View code for Galleria slideshow"
                 >View code</a
               >
             </article>
@@ -245,42 +237,43 @@
           <li class="c-projects__item">
             <article
               class="c-project-card"
-              aria-labelledby="e-learning-landing-page-title"
+              aria-labelledby="flashcard-app-title"
             >
               <picture class="c-project-card__preview">
                 <source
-                  srcset="./assets/images/thumbnail-project-2-large.webp"
-                  type="image/webp"
+                  srcset="./assets/images/flashcard-app-large.jpg"
+                  type="image/jpeg"
                   media="(min-width: 48em)"
                 />
                 <img
-                  src="./assets/images/thumbnail-project-2-small.webp"
+                  src="./assets/images/flashcard-app-small.jpg"
                   alt=""
                 />
               </picture>
               <h3
                 class="c-project-card__title"
-                id="e-learning-landing-page-title"
+                id="flashcard-app-title"
               >
-                E-learning landing page
+                Flashcard app
               </h3>
               <ul
                 class="c-project-card__technologies"
                 aria-label="Technologies"
               >
                 <li class="c-project-card__technology">HTML</li>
-                <li class="c-project-card__technology">CSS</li>
+                <li class="c-project-card__technology">SCSS</li>
+                <li class="c-project-card__technology">JavaScript</li>
               </ul>
               <a
                 class="c-project-card__link"
-                href="#"
-                aria-label="View project for E-learning landing page"
+                href="https://jonghwascript.github.io/flashcard-app/"
+                aria-label="View project for Flashcard app"
                 >View project</a
               >
               <a
                 class="c-project-card__link"
-                href="#"
-                aria-label="View code for E-learning landing page"
+                href="https://github.com/jonghwascript/flashcard-app"
+                aria-label="View code for Flashcard app"
                 >View code</a
               >
             </article>
@@ -288,24 +281,112 @@
           <li class="c-projects__item">
             <article
               class="c-project-card"
-              aria-labelledby="todo-web-app-title"
+              aria-labelledby="space-tourism-website-title"
             >
               <picture class="c-project-card__preview">
                 <source
-                  srcset="./assets/images/thumbnail-project-3-large.webp"
-                  type="image/webp"
+                  srcset="./assets/images/space-tourism-website-large.jpg"
+                  type="image/jpeg"
                   media="(min-width: 48em)"
                 />
                 <img
-                  src="./assets/images/thumbnail-project-3-small.webp"
+                  src="./assets/images/space-tourism-website-small.jpg"
                   alt=""
                 />
               </picture>
               <h3
                 class="c-project-card__title"
-                id="todo-web-app-title"
+                id="space-tourism-website-title"
               >
-                Todo web app
+                Space tourism website
+              </h3>
+              <ul
+                class="c-project-card__technologies"
+                aria-label="Technologies"
+              >
+                <li class="c-project-card__technology">HTML</li>
+                <li class="c-project-card__technology">SCSS</li>
+                <li class="c-project-card__technology">JavaScript</li>
+              </ul>
+              <a
+                class="c-project-card__link"
+                href="https://jonghwascript.github.io/space-tourism-website/"
+                aria-label="View project for Space tourism website"
+                >View project</a
+              >
+              <a
+                class="c-project-card__link"
+                href="https://github.com/jonghwascript/space-tourism-website"
+                aria-label="View code for Space tourism website"
+                >View code</a
+              >
+            </article>
+          </li>
+          <li class="c-projects__item">
+            <article
+              class="c-project-card"
+              aria-labelledby="ecommerce-product-page-title"
+            >
+              <picture class="c-project-card__preview">
+                <source
+                  srcset="./assets/images/ecommerce-product-page-large.jpg"
+                  type="image/jpeg"
+                  media="(min-width: 48em)"
+                />
+                <img
+                  src="./assets/images/ecommerce-product-page-small.jpg"
+                  alt=""
+                />
+              </picture>
+              <h3
+                class="c-project-card__title"
+                id="ecommerce-product-page-title"
+              >
+                E-commerce product
+              </h3>
+              <ul
+                class="c-project-card__technologies"
+                aria-label="Technologies"
+              >
+                <li class="c-project-card__technology">HTML</li>
+                <li class="c-project-card__technology">SCSS</li>
+                <li class="c-project-card__technology">JavaScript</li>
+              </ul>
+              <a
+                class="c-project-card__link"
+                href="https://jonghwascript.github.io/ecommerce-product-page/"
+                aria-label="View project for E-commerce product"
+                >View project</a
+              >
+              <a
+                class="c-project-card__link"
+                href="https://github.com/jonghwascript/ecommerce-product-page"
+                aria-label="View code for E-commerce product"
+                >View code</a
+              >
+            </article>
+          </li>
+          <li class="c-projects__item">
+            <article
+              class="c-project-card"
+              aria-labelledby="single-page-design-portfolio-title"
+            >
+              <picture class="c-project-card__preview">
+                <source
+                  srcset="./assets/images/single-page-design-portfolio-large.jpg"
+                  type="image/jpeg"
+                  media="(min-width: 48em)"
+                />
+                <img
+                  src="./assets/images/single-page-design-portfolio-small.jpg"
+                  alt=""
+                />
+              </picture>
+              <h3
+                class="c-project-card__title"
+                id="single-page-design-portfolio-title"
+              >
+                Single-page design portfolio
               </h3>
               <ul
                 class="c-project-card__technologies"
@@ -317,14 +398,14 @@
               </ul>
               <a
                 class="c-project-card__link"
-                href="#"
-                aria-label="View project for Todo web app"
+                href="https://jonghwascript.github.io/single-page-design-portfolio/"
+                aria-label="View project for Single-page design portfolio"
                 >View project</a
               >
               <a
                 class="c-project-card__link"
-                href="#"
-                aria-label="View code for Todo web app"
+                href="https://github.com/jonghwascript/single-page-design-portfolio"
+                aria-label="View code for Single-page design portfolio"
                 >View code</a
               >
             </article>
@@ -332,131 +413,43 @@
           <li class="c-projects__item">
             <article
               class="c-project-card"
-              aria-labelledby="entertainment-web-app-title"
+              aria-labelledby="room-homepage-title"
             >
               <picture class="c-project-card__preview">
                 <source
-                  srcset="./assets/images/thumbnail-project-4-large.webp"
-                  type="image/webp"
+                  srcset="./assets/images/room-homepage-large.jpg"
+                  type="image/jpeg"
                   media="(min-width: 48em)"
                 />
                 <img
-                  src="./assets/images/thumbnail-project-4-small.webp"
+                  src="./assets/images/room-homepage-small.jpg"
                   alt=""
                 />
               </picture>
               <h3
                 class="c-project-card__title"
-                id="entertainment-web-app-title"
+                id="room-homepage-title"
               >
-                Entertainment web app
+                Room homepage
               </h3>
               <ul
                 class="c-project-card__technologies"
                 aria-label="Technologies"
               >
                 <li class="c-project-card__technology">HTML</li>
-                <li class="c-project-card__technology">CSS</li>
+                <li class="c-project-card__technology">SCSS</li>
                 <li class="c-project-card__technology">JavaScript</li>
               </ul>
               <a
                 class="c-project-card__link"
-                href="#"
-                aria-label="View project for Entertainment web app"
+                href="https://jonghwascript.github.io/room-homepage/"
+                aria-label="View project for Room homepage"
                 >View project</a
               >
               <a
                 class="c-project-card__link"
-                href="#"
-                aria-label="View code for Entertainment web app"
-                >View code</a
-              >
-            </article>
-          </li>
-          <li class="c-projects__item">
-            <article
-              class="c-project-card"
-              aria-labelledby="memory-game-title"
-            >
-              <picture class="c-project-card__preview">
-                <source
-                  srcset="./assets/images/thumbnail-project-5-large.webp"
-                  type="image/webp"
-                  media="(min-width: 48em)"
-                />
-                <img
-                  src="./assets/images/thumbnail-project-5-small.webp"
-                  alt=""
-                />
-              </picture>
-              <h3
-                class="c-project-card__title"
-                id="memory-game-title"
-              >
-                Memory Game
-              </h3>
-              <ul
-                class="c-project-card__technologies"
-                aria-label="Technologies"
-              >
-                <li class="c-project-card__technology">HTML</li>
-                <li class="c-project-card__technology">CSS</li>
-                <li class="c-project-card__technology">JavaScript</li>
-              </ul>
-              <a
-                class="c-project-card__link"
-                href="#"
-                aria-label="View project for Memory Game"
-                >View project</a
-              >
-              <a
-                class="c-project-card__link"
-                href="#"
-                aria-label="View code for Memory Game"
-                >View code</a
-              >
-            </article>
-          </li>
-          <li class="c-projects__item">
-            <article
-              class="c-project-card"
-              aria-labelledby="art-gallery-showcase-title"
-            >
-              <picture class="c-project-card__preview">
-                <source
-                  srcset="./assets/images/thumbnail-project-6-large.webp"
-                  type="image/webp"
-                  media="(min-width: 48em)"
-                />
-                <img
-                  src="./assets/images/thumbnail-project-6-small.webp"
-                  alt=""
-                />
-              </picture>
-              <h3
-                class="c-project-card__title"
-                id="art-gallery-showcase-title"
-              >
-                Art gallery showcase
-              </h3>
-              <ul
-                class="c-project-card__technologies"
-                aria-label="Technologies"
-              >
-                <li class="c-project-card__technology">HTML</li>
-                <li class="c-project-card__technology">CSS</li>
-                <li class="c-project-card__technology">JavaScript</li>
-              </ul>
-              <a
-                class="c-project-card__link"
-                href="#"
-                aria-label="View project for Art gallery showcase"
-                >View project</a
-              >
-              <a
-                class="c-project-card__link"
-                href="#"
-                aria-label="View code for Art gallery showcase"
+                href="https://github.com/jonghwascript/room-homepage"
+                aria-label="View code for Room homepage"
                 >View code</a
               >
             </article>
@@ -483,12 +476,19 @@
 
         <form
           class="c-contact-form"
+          id="contact-form"
+          tabindex="-1"
           method="post"
           aria-labelledby="contact-title"
         >
+          <p>All fields are required.</p>
+          <div class="form-errors" tabindex="-1" aria-labelledby="form-errors-title" role="region" hidden>
+            <h3 id="form-errors-title">Check your message</h3>
+            <ul></ul>
+          </div>
           <div class="c-contact-form__field">
             <label
-              class="c-contact-form__label u-sr-only"
+              class="c-contact-form__label"
               for="contact-name"
               >Name</label
             >
@@ -497,30 +497,33 @@
               id="contact-name"
               name="name"
               type="text"
-              placeholder="NAME"
+
               autocomplete="name"
               required
             />
+            <span id="contact-name-error" class="c-contact-form__error" hidden></span>
           </div>
           <div class="c-contact-form__field">
             <label
-              class="c-contact-form__label u-sr-only"
+              class="c-contact-form__label"
               for="contact-email"
               >Email</label
             >
             <input
               class="c-contact-form__input"
               id="contact-email"
+
               name="email"
               type="email"
               autocomplete="email"
-              placeholder="EMAIL"
+
               required
             />
+            <span id="contact-email-error" class="c-contact-form__error" hidden></span>
           </div>
           <div class="c-contact-form__field">
             <label
-              class="c-contact-form__label u-sr-only"
+              class="c-contact-form__label"
               for="contact-message"
               >Message</label
             >
@@ -529,9 +532,9 @@
               id="contact-message"
               name="message"
               rows="4"
-              placeholder="MESSAGE"
               required
             ></textarea>
+            <span id="contact-message-error" class="c-contact-form__error" hidden></span>
           </div>
           <button
             class="c-contact-form__submit"
@@ -547,7 +550,7 @@
       <a
         class="c-site-brand"
         href="#intro"
-        >adamkeyes</a
+        >jason</a
       >
       <ul class="c-social-links">
         <li class="c-social-links__item">
@@ -596,5 +599,6 @@
         </li>
       </ul>
     </footer>
+    <script src="contact.js"></script>
   </body>
 </html>
