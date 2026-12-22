@@ -813,6 +813,7 @@ body {
   margin-top: 8px;
 }
 
+/* 스마트폰이나 태블릿에서 손가락으로 화면을 터치하는 경우 */
 @media (pointer: coarse) {
   .c-social-links {
     width: max-content;
@@ -865,6 +866,7 @@ body {
   }
 }
 
+/* 사용자가 운영체제에서 **강제 색상 모드(Forced Colors Mode)**를 활성화했을 때  */
 @media (forced-colors: active) {
   :focus-visible {
     outline-color: Highlight;
